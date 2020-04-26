@@ -1,0 +1,1 @@
+This page will discuss cases where loops can be avoided, so that resulting code is faster.
