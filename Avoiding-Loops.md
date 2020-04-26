@@ -20,8 +20,11 @@ tic
 Rx=X-P(1); 
 Ry=Y-P(2);
 R=sqrt(Rx.^2+Ry.^2); % absolute distance from P to any other point on the grid
-toc
+toc</pre>
 
+This took `Elapsed time is 0.010168 seconds.`
+
+<pre>
 % Lets plot the distance plot
 contourf(X,Y,R);
 daspect([1 1 1]); % preserving aspect ratio of the plot
@@ -44,4 +47,6 @@ end
 toc
 </pre>
 
-Vectorized version is approximately 10 times faster
+This took `Elapsed time is 0.127447 seconds.`
+
+**Vectorized version is approximately 10 times faster**.
