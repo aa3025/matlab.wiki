@@ -41,7 +41,7 @@ for i=1:rows
     for j=1:cols
         Rx=X(i,j)-P(1);
         Ry=Y(i,j)-P(2);
-        R(i,j)=Rx^2+Ry^2; % Rx and Ry are scalars here
+        R(i,j)=sqrt(Rx^2+Ry^2); % Rx and Ry are scalars here
     end
 end
 toc
