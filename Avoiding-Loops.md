@@ -16,9 +16,10 @@ Now lets find the distance from this point P to any point on our XY grid:
 ## Vectorized way (no loops)
 <pre>
 tic
-Rx=X-P(1); % Rx and Ry are matrices with x- and y-distances to point P from any other point
+% Rx and Ry are matrices with x- and y-distances to point P from any other point
+Rx=X-P(1); 
 Ry=Y-P(2);
-R=sqrt(Rx.^2+Ry.^2);
+R=sqrt(Rx.^2+Ry.^2); % absolute distance from P to any other point on the grid
 toc
 
 % Lets plot the distance plot
