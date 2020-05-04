@@ -19,7 +19,7 @@ tic
 % Rx and Ry are matrices with x- and y-distances to point P from any other point
 Rx=X-P(1); 
 Ry=Y-P(2);
-R=sqrt(Rx.^2+Ry.^2); % absolute distance from P to any other point on the grid
+R=hypot(Rx,Ry); % absolute distance from P to any other point on the grid
 toc</pre>
 
 This took `Elapsed time is 0.010168 seconds.`
@@ -41,7 +41,7 @@ for i=1:rows
     for j=1:cols
         Rx=X(i,j)-P(1);
         Ry=Y(i,j)-P(2);
-        R(i,j)=sqrt(Rx^2+Ry^2); % Rx and Ry are scalars here
+        R(i,j)=hypot(Rx,Ry); % Rx and Ry are scalars here (same as sqrt(Rx^2+Ry^2) )
     end
 end
 toc
